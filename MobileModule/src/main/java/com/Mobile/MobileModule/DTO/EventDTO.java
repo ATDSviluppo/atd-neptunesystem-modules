@@ -18,4 +18,6 @@ public class EventDTO {
     private String deviceId;
 
     private String note;
+
+    private String reparto;
 }
