@@ -20,4 +20,6 @@ public class EventDTO {
     private String note;
 
     private String reparto;
+
+    private String email;
 }
